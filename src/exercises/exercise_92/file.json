@@ -1,0 +1,13 @@
+[ {
+  "name" : "john",
+  "address" : "Barkley street, NY - EUA",
+  "user_email" : "john@email.com"
+}, {
+  "name" : "jane",
+  "address" : "Mines street, LA - EUA",
+  "user_email" : "jane@email.com"
+}, {
+  "name" : "abby",
+  "address" : "Nash street, BO - EUA",
+  "user_email" : "abby@email.com"
+} ]

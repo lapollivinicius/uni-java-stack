@@ -1,0 +1,21 @@
+[
+  {
+    "type": "SQUARE",
+    "properties": {
+      "size": 20
+    }
+  },
+  {
+    "type": "CIRCLE",
+    "properties": {
+      "radius": 20
+    }
+  },
+  {
+    "type": "RECTANGLE",
+    "properties": {
+      "width": 20.5,
+      "height": 10.5
+    }
+  }
+]

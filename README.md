@@ -144,12 +144,12 @@ src
 
 Acess Mod
 
-| Modificador                           | Mesma classe | Mesmo package | Subclasse | Outro package |
-| ------------------------------------- | :----------: | :-----------: | :-------: | :-----------: |
-| `private`                             |       ✅      |       ❌       |     ❌     |       ❌       |
-| *(sem modificador)* (package-private) |       ✅      |       ✅       |     ❌*    |       ❌       |
-| `protected`                           |       ✅      |       ✅       |     ✅     |       ❌       |
-| `public`                              |       ✅      |       ✅       |     ✅     |       ✅       |
+| Modificador                            | Mesma classe | Mesmo package | Subclasse | Outro package |
+|----------------------------------------|--------------|---------------|-----------|---------------|
+| `private`                              | V            | X             | X         | X             |
+| *(sem modificador)* (package-private)  | V            | V             | X*        | X             |
+| `protected`                            | V            | V             | V         | X             |
+| `public`                               | V            | V             | V         | V             |
 
 
 Caracteristics
@@ -164,3 +164,70 @@ Caracteristics
 interfaces
 
 - objects and methods (typing)
+
+### MODULES (JAVA 9+)
+
+The **Java Platform Module System (JPMS)** was introduced in Java 9 to organize applications 
+into independent modules, making dependencies explicit and improving encapsulation, 
+maintainability, and security.
+
+A module is a collection of related packages that declares which other modules it 
+depends on and which packages it exposes.
+
+**Module Descriptor (`module-info.java`)**
+
+Every named module has a `module-info.java` file at its root, defining its configuration.
+
+```java
+module com.example.app {
+    requires java.sql;
+    exports com.example.app.api;
+    opens com.domain.app.Authenticator;
+}
+```
+
+**com.domain.app.Authenticator Directives:**
+
+| Directive           | Purpose                                           |
+|---------------------|---------------------------------------------------|
+| `requires`          | Declares a dependency on another module.          |
+| `exports`           | Makes a package accessible to other modules.      |
+| `opens`             | Allows reflective access to a package at runtime. |
+| `uses`              | Declares a dependency on a service interface.     |
+| `provides ... with` | Registers an implementation of a service.         |
+
+**Important Concepts:**
+- `java.base` is the fundamental module and is automatically available to all modules.
+- Modules provide stronger encapsulation than packages: only exported packages are accessible to other modules through normal Java access.
+- `exports` controls regular access, while `opens` controls reflective access.
+- The module system supports reliable configuration by explicitly declaring dependencies.
+- Modules can depend on other modules, forming a dependency graph.
+
+**Example Project Structure:**
+
+```text
+src/
+└── com.example.app/
+    ├── module-info.java
+    └── com/
+        └── example/
+            └── app/
+                ├── com.domain.app.Authenticator.java
+                └── api/
+                    └── UserService.java
+```
+
+**Compiling and Running:**
+
+```bash
+javac -d out --module-source-path src \
+    -m com.example.app
+
+java --module-path out \
+    -m com.example.app/com.example.com.domain.app.com.domain.app.Authenticator
+```
+
+**Remember:** Packages organize classes; modules organize packages and explicitly control dependencies and accessibility.
+
+
+

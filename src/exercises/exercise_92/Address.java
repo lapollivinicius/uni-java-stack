@@ -1,0 +1,40 @@
+package exercises.exercise_92;
+
+import com.fasterxml.jackson.databind.annotation.JsonSerialize;
+
+@JsonSerialize(using = AddressSerializate.class)
+public class Address {
+
+    private String street;
+    private String city;
+    private String country;
+
+    public Address() {};
+
+    public Address(String city, String country, String street) {
+        this.city = city;
+        this.country = country;
+        this.street = street;
+    }
+
+    public String getCity() {return city;}
+
+    public void setCity(String city) {this.city = city;}
+
+    public String getCountry() {return country;}
+
+    public void setCountry(String country) {this.country = country;}
+
+    public String getStreet() {return street;}
+
+    public void setStreet(String street) {this.street = street;}
+
+    @Override
+    public String toString() {
+        return "Address{" +
+                "city='" + city + '\'' +
+                ", street='" + street + '\'' +
+                ", country='" + country + '\'' +
+                '}';
+    }
+}
