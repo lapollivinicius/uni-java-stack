@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/modules/app-module/app-module.iml" filepath="$PROJECT_DIR$/modules/app-module/app-module.iml" />
+      <module fileurl="file://$PROJECT_DIR$/modules/security-impl-module/security-impl-module.iml" filepath="$PROJECT_DIR$/modules/security-impl-module/security-impl-module.iml" />
+      <module fileurl="file://$PROJECT_DIR$/modules/security-module/security-module.iml" filepath="$PROJECT_DIR$/modules/security-module/security-module.iml" />
+      <module fileurl="file://$PROJECT_DIR$/uni-java-stack.iml" filepath="$PROJECT_DIR$/uni-java-stack.iml" />
+    </modules>
+  </component>
+</project>

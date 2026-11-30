@@ -2,7 +2,7 @@ import com.domain.security.SecurityAuth;
 
 module app.module {
 
-    // this is an config file to modules
+    // this is  config file to modules
     // use requires to import some module
     requires security.module;
 
