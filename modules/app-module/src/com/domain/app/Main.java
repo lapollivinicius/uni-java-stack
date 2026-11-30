@@ -1,6 +1,7 @@
 package com.domain.app;
 
 import com.domain.security.SecurityAuth;
+import com.domain.security.impl.SecurityAuthImpl;
 
 import java.util.ServiceLoader;
 
@@ -17,6 +18,9 @@ public class Main {
 
         boolean isAuthenticated = securityAuth.authenticate("A", "B");
         System.out.println(isAuthenticated);
+
+        SecurityAuthImpl sai = new SecurityAuthImpl();
+        System.out.println(sai.authenticate("B", "A"));
 
     }
 
