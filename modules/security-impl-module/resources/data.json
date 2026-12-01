@@ -1,0 +1,16 @@
+{
+  "credentials": [
+    {
+      "username": "john",
+      "password": "123john"
+    },
+    {
+      "username": "lane",
+      "password": "123lane"
+    },
+    {
+      "username": "mary",
+      "password": "123mary"
+    }
+  ]
+}

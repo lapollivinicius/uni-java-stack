@@ -16,11 +16,11 @@ public class Main {
                 .findFirst()
                 .orElseThrow();
 
-        boolean isAuthenticated = securityAuth.authenticate("A", "B");
+        boolean isAuthenticated = securityAuth.authenticate("john", "123john");
         System.out.println(isAuthenticated);
 
         SecurityAuthImpl sai = new SecurityAuthImpl();
-        System.out.println(sai.authenticate("B", "A"));
+        System.out.println(sai.authenticate("mary", "123mary"));
 
     }
 

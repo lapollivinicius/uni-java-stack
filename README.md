@@ -229,5 +229,90 @@ java --module-path out \
 
 **Remember:** Packages organize classes; modules organize packages and explicitly control dependencies and accessibility.
 
+`jdeps` — Java Dependency Analysis Tool
+jdeps is a command-line tool included in the JDK that analyzes Java class and module dependencies.
+
+Main purposes:
+- Identify dependencies between classes, packages, and modules.
+- Detect dependencies on internal JDK APIs.
+- Analyze module dependencies when migrating to Java Platform Module System (JPMS).
+- Help identify missing or unnecessary module dependencies.
+
+Common commands
+```bash
+# Analyze a JAR
+jdeps myapp.jar
+
+# Show package-level dependencies
+jdeps -verbose:package myapp.jar
+
+# Show module dependencies
+jdeps --list-deps myapp.jar
+
+# Show transitive module dependencies
+jdeps --list-reduced-deps myapp.jar
+
+# Analyze a specific module
+jdeps --module-path mods --module mymodule
+
+# Generate module-info.java
+jdeps --generate-module-info out myapp.jar
+```
+
+Important options
+Option	Description
+-verbose:class	Shows class-level dependencies
+-verbose:package	Shows package-level dependencies
+--list-deps	Lists module dependencies
+--list-reduced-deps	Lists reduced module dependencies
+--module-path	Specifies the module path
+--generate-module-info	Generates a module descriptor
+
+Remember: jdeps is an analysis tool, not a dependency manager. It helps understand and organize dependencies, especially when working with JPMS (module-info.java).
+
+jlink — Java Linker Tool
+jlink is a command-line tool included in the JDK that creates custom Java runtime images containing only the modules required by an application.
+
+Main purposes:
+- Create a lightweight custom Java runtime.
+- Include only the required JDK modules.
+- Reduce application distribution size.
+- Package an application with its own runtime, without requiring a separate Java installation.
+
+Common commands
+```bash
+# Create a custom runtime image
+jlink --module-path $JAVA_HOME/jmods:mods \
+--add-modules com.example.app \
+--output custom-runtime
+
+# Include additional modules
+jlink --module-path $JAVA_HOME/jmods:mods \
+--add-modules com.example.app,java.sql \
+--output custom-runtime
+
+# Strip debug information and man pages
+jlink --module-path $JAVA_HOME/jmods:mods \
+--add-modules com.example.app \
+--strip-debug \
+--no-man-pages \
+--output custom-runtime
+```
+
+Important options
+
+Option	Description
+`--module-path`	Specifies where to find modules
+`--add-modules`	Defines the root modules to include
+`--output`	Specifies the output directory
+`--strip-debug`	Removes debug information
+`--no-man-pages`	Excludes man pages
+`--no-header-files`	Excludes C header files
+`--compress`	Compresses resources
 
 
+Remember: jlink creates a custom runtime image, not just a JAR. It is especially useful for modular applications using JPMS (module-info.java).
+
+Quick comparison:
+- jdeps → Analyzes dependencies.
+- jlink → Builds a custom runtime using modules.
