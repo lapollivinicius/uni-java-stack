@@ -23,7 +23,7 @@ public class Main {
   }
 
   public static void main(String[] args) {
-    exercise_32 account = new exercise_32();
+    Main account = new Main();
     account.deposit(100.00);
     System.out.println(account.consult());
   }

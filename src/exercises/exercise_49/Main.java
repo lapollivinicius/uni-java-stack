@@ -36,7 +36,7 @@ public class Main {
 
     public static void main(String[] args) {
 
-        exercise_49 ex = new exercise_49();
+        Main ex = new Main();
         System.out.println(ex.getStatsInstance());
 
     }

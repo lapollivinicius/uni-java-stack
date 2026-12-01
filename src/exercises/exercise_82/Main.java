@@ -1,4 +1,4 @@
-package src.Advanced.exercises.exercise_82;
+package exercises.exercise_82;
 
 import java.util.List;
 

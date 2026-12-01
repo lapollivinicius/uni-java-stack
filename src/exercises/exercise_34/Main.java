@@ -4,7 +4,7 @@ public class Main {
 
     private static int number;
 
-    exercise_34() {
+    Main() {
         number++;
         System.out.println(number);
     }
@@ -22,16 +22,16 @@ public class Main {
     }
 
     public static void main(String[] args)  {
-        exercise_34 myClass = new exercise_34();
+        Main myClass = new Main();
 
-        exercise_34.inc();
+        Main.inc();
 
-        System.out.println(exercise_34.number());
+        System.out.println(Main.number());
 
-        exercise_34.dec();
-        exercise_34.dec();
+        Main.dec();
+        Main.dec();
 
-        System.out.println(exercise_34.number());
+        System.out.println(Main.number());
 
     }
 

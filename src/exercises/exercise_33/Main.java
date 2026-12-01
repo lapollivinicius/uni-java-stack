@@ -21,7 +21,7 @@ public class Main {
   }
 
   public static void main(String[] args) {
-    exercise_33 student = new exercise_33();
+    Main student = new Main();
     String[] modules = {"plants", "animals"};
     student.register(123456, "john", "Biology", modules);
     String info = student.informations();
