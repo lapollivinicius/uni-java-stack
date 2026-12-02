@@ -157,8 +157,8 @@ public class Lst {
         /* LINKEDLIST
            - it works based in nodes
            - arrays with fixed spaces
-
          */
+        List<Integer> lst_4 = new LinkedList<>();
 
 
 

@@ -48,12 +48,13 @@ public class Generics<T> {
 
         // wildcards - it is used to gives types permission to subclass from superclass
         // to use a list with super or sub, we need to use wildcard
-        List<? super child> p = new ArrayList<parent>();
+        List<? super child> p = new ArrayList<>();
         // lower bound to up -> it means that list accept sub and superclasses
 
         // when we define an extends to list per example, we didn't add more itens
-        List<? extends parent> c = new ArrayList<child>();
-        // upper bound to down -> but list don't accept itens, but if it accept, it could accept every class that extends that super class
+        List<? extends parent> c = new ArrayList<>();
+        // upper bound to down -> but list don't accept itens
+        // cause if it accepts, it could accept every class that extends that super class
 
         // ? extends|super class -> it means anything that (extends or it is a superclass) to class)
         // <?> -> it means <? extends Object>

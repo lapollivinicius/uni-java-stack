@@ -7,8 +7,6 @@ public class Arr {
 
     static void main() {
 
-        // TODO more exercises about arrays and manipulate: search, iterate and compare
-
         /* ARRAYS
            - they are objects (it's handle as object)
              some array var is a ref to heap
