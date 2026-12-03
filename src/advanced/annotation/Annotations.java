@@ -10,7 +10,7 @@ public class Annotations {
     // when an annotations have only a "value" att, this one can be ommited
     // int value() -> it can be ommited @Date(10)
 
-    /**
+    /*
      * @Override
      * @Deprecated
      * @SuppressWarnings
