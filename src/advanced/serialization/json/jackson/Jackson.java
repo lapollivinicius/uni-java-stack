@@ -1,4 +1,4 @@
-package serialization.json.jackson;
+package advanced.serialization.json.jackson;
 
 import com.fasterxml.jackson.annotation.JsonAutoDetect;
 import com.fasterxml.jackson.annotation.JsonInclude;
@@ -49,7 +49,7 @@ public class Jackson {
         String json = mapper.writeValueAsString(person);
         System.out.println(json);
 
-        Path file = Path.of("src", "serialization", "json", "jackson", "file.json");
+        Path file = Path.of("src", "advanced/serialization", "json", "jackson", "file.json");
         try (OutputStream out = Files.newOutputStream(file)) {
 
             // this method can write the json string in a file

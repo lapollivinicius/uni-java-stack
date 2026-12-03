@@ -1,4 +1,4 @@
-package serialization.json.jackson;
+package advanced.serialization.json.jackson;
 
 import com.fasterxml.jackson.core.JacksonException;
 import com.fasterxml.jackson.core.JsonParser;

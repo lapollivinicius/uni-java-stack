@@ -1,4 +1,4 @@
-package serialization.json.jackson;
+package advanced.serialization.json.jackson;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
 import com.fasterxml.jackson.annotation.JsonIgnore;

@@ -1,4 +1,4 @@
-package serialization;
+package advanced.serialization;
 
 import java.io.IOException;
 import java.io.ObjectInputStream;
@@ -13,7 +13,7 @@ public class Serialization {
 
         MyFavoriteClass mfc = new MyFavoriteClass("john", "littleJohn");
 
-        Path file = Path.of("./src", "serialization", "objects", "mfc.bin");
+        Path file = Path.of("./src", "advanced/serialization", "objects", "mfc.bin");
 
         // output object to binary
         ObjectOutputStream oos = new ObjectOutputStream(Files.newOutputStream(file));
