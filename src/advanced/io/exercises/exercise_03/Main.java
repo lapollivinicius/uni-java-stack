@@ -1,6 +1,6 @@
 package advanced.io.exercises.exercise_03;
 
-import java.io.IOException;
+import java.util.List;
 
 public class Main {
 
@@ -8,7 +8,7 @@ public class Main {
 
         ProcessingData pd = new ProcessingData();
 
-        pd.getContent();
+        pd.generateReport();
 
     }
 
