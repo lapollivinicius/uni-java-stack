@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/modules/app-module/app-module.iml" filepath="$PROJECT_DIR$/modules/app-module/app-module.iml" />
+      <module fileurl="file://$PROJECT_DIR$/projects/personalfinance/personalfinance.iml" filepath="$PROJECT_DIR$/projects/personalfinance/personalfinance.iml" />
       <module fileurl="file://$PROJECT_DIR$/modules/security-impl-module/security-impl-module.iml" filepath="$PROJECT_DIR$/modules/security-impl-module/security-impl-module.iml" />
       <module fileurl="file://$PROJECT_DIR$/modules/security-module/security-module.iml" filepath="$PROJECT_DIR$/modules/security-module/security-module.iml" />
       <module fileurl="file://$PROJECT_DIR$/uni-java-stack.iml" filepath="$PROJECT_DIR$/uni-java-stack.iml" />

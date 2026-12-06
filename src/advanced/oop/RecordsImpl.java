@@ -1,4 +1,4 @@
-package src.Advanced.advanced.oop;
+package advanced.oop;
 
 public class RecordsImpl {
 

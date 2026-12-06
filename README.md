@@ -232,7 +232,7 @@ java --module-path out \
 `jdeps` — Java Dependency Analysis Tool
 jdeps is a command-line tool included in the JDK that analyzes Java class and module dependencies.
 
-Main purposes:
+finance.Main purposes:
 - Identify dependencies between classes, packages, and modules.
 - Detect dependencies on internal JDK APIs.
 - Analyze module dependencies when migrating to Java Platform Module System (JPMS).
@@ -273,7 +273,7 @@ Remember: jdeps is an analysis tool, not a dependency manager. It helps understa
 jlink — Java Linker Tool
 jlink is a command-line tool included in the JDK that creates custom Java runtime images containing only the modules required by an application.
 
-Main purposes:
+finance.Main purposes:
 - Create a lightweight custom Java runtime.
 - Include only the required JDK modules.
 - Reduce application distribution size.

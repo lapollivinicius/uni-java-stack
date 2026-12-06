@@ -55,10 +55,10 @@ Java provides classes to format numbers, currencies, and dates according to regi
 NumberFormat numberFormat =
     NumberFormat.getInstance(locale);
 
-NumberFormat currency =
+NumberFormat country =
     NumberFormat.getCurrencyInstance(locale);
 
-System.out.println(currency.format(1500.50));
+System.out.println(country.format(1500.50));
 ```
 
 **DateTimeFormatter:**
