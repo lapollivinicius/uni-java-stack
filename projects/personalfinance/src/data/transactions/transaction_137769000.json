@@ -1,0 +1,58 @@
+[
+  {
+    "id": "b213692f-7a9e-424f-b34c-1d226f41b896",
+    "description": "Salary",
+    "amount": 3000.000000,
+    "type": "INCOME",
+    "date": "2026-12-06",
+    "category": "SALARY"
+  },
+  {
+    "id": "b83b0ac9-a0d1-483d-bc09-19381448ac6d",
+    "description": "Uber",
+    "amount": 1718.000000,
+    "type": "INCOME",
+    "date": "2026-12-06",
+    "category": "EXTRA"
+  },
+  {
+    "id": "8b4fd090-03d5-4fcc-a068-5fcc4e10dedc",
+    "description": "Restaurant",
+    "amount": 29.000000,
+    "type": "EXPENSE",
+    "date": "2026-12-06",
+    "category": "FOOD"
+  },
+  {
+    "id": "7cc6f68e-e65f-4100-9e42-13fe0236e8ff",
+    "description": "SuperMarket",
+    "amount": 171.000000,
+    "type": "EXPENSE",
+    "date": "2026-12-06",
+    "category": "FOOD"
+  },
+  {
+    "id": "6e3c7748-34f7-44a4-a711-23621cf42d2a",
+    "description": "Mc Donald's",
+    "amount": 17.000000,
+    "type": "EXPENSE",
+    "date": "2026-12-06",
+    "category": "FOOD"
+  },
+  {
+    "id": "3dffa55c-fcb8-4ae8-998d-4364770ba19f",
+    "description": "Gas Station",
+    "amount": 40.000000,
+    "type": "EXPENSE",
+    "date": "2026-12-06",
+    "category": "CAR"
+  },
+  {
+    "id": "e6139be8-bf63-4237-af75-7fd98d5116f9",
+    "description": "Repair Car",
+    "amount": 80.000000,
+    "type": "EXPENSE",
+    "date": "2026-12-06",
+    "category": "CAR"
+  }
+]

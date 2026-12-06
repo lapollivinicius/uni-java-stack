@@ -36,7 +36,7 @@ public class Main {
         System.out.println(transactionService.getBalance());
 
         ReportService reportService = new ReportService(transactionRepository);
-        reportService.setLocale("pt", "BR");
+        reportService.setLocale("en", "US");
         reportService.setDateFormat("yyyy/MM/dd");
         reportService.generateReport();
         reportService.exportTransactions();
