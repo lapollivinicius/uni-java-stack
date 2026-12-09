@@ -116,6 +116,65 @@ class Counter {
 }
 ```
 
+### `wait()`, `notify()` and `notifyAll()`
+
+These methods let threads coordinate by waiting for a condition associated with
+an object's monitor. They are methods of `Object`, so every Java object can be
+used as a monitor. They are useful for low-level coordination, such as a
+producer waiting until a buffer has space and a consumer waiting until it has
+data.
+
+- `wait()` releases the monitor and suspends the current thread until it is
+  notified, interrupted, or (with the timed overload) its timeout expires.
+- `notify()` wakes one arbitrarily chosen thread waiting on the same monitor.
+- `notifyAll()` wakes all threads waiting on the same monitor; they must still
+  reacquire the monitor, and then check whether their condition is true.
+
+The calling thread must own that object's monitor. In practice, call these
+methods inside a `synchronized` block or method on the same object; otherwise
+Java throws `IllegalMonitorStateException`.
+
+```java
+class OneSlotBuffer {
+    private String item;
+
+    public synchronized void put(String value) throws InterruptedException {
+        while (item != null) {
+            wait(); // Releases this object's monitor while waiting.
+        }
+        item = value;
+        notifyAll();
+    }
+
+    public synchronized String take() throws InterruptedException {
+        while (item == null) {
+            wait();
+        }
+        String value = item;
+        item = null;
+        notifyAll();
+        return value;
+    }
+}
+```
+
+Always test the condition in a `while` loop, not an `if`: a thread can wake
+without a notification (a spurious wakeup), or another thread may change the
+condition before it reacquires the monitor. Notification is only a signal to
+check the condition; it does not transfer the lock or guarantee the condition
+is now true. `wait()` also releases only the monitor on which it is called.
+
+Use `notify()` only when any one waiting thread can make progress and no other
+waiter could be left blocked despite work being available. `notifyAll()` is
+often the safer choice when multiple conditions or kinds of waiter share a
+monitor, since the right waiter can proceed after waking and reacquiring the
+lock. For most application code, prefer higher-level utilities such as
+`BlockingQueue`, `CountDownLatch`, `Semaphore`, or `Condition` with
+`Lock` instead of managing `wait`/`notify` directly.
+
+`wait()` throws `InterruptedException`; handle it or declare it. It differs
+from `sleep()`: sleeping does not release any monitor held by the thread.
+
 ### volatile
 
 The `volatile` keyword guarantees visibility of changes to a variable across threads.
