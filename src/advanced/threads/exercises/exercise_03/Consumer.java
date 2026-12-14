@@ -13,12 +13,28 @@ public class Consumer implements Runnable {
     @Override
     public void run() {
         while (true) {
-            consumer(queue.poll());
+            try {
+                consumer();
+                Thread.sleep(300);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                return;
+            }
         }
     }
 
-    private void consumer(int value) {
-        value *= 2;
-        System.out.printf("[%s] %d", Thread.currentThread().getName(), value);
+    private void consumer() throws InterruptedException {
+        synchronized (queue) {
+
+            while (queue.isEmpty()) {
+                queue.wait();
+                System.out.printf("\033[31m[%s]\033[0m consumer resumed\n", Thread.currentThread().getName());
+            }
+
+            int value = queue.poll();
+            queue.notifyAll();
+            System.out.printf("\033[33m[%s]\033[0m consumed %d\n", Thread.currentThread().getName(), value);
+        }
+
     }
 }
