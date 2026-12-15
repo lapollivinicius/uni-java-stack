@@ -116,6 +116,37 @@ class Counter {
 }
 ```
 
+### `Semaphore`
+
+A `Semaphore` controls how many threads can access a resource at the same time.
+It keeps a number of permits: `acquire()` takes a permit (waiting if none are
+available), and `release()` returns one. Unlike `synchronized`, which allows
+only one thread into a critical section at a time, a semaphore can allow a
+fixed number of threads concurrently.
+
+```java
+import java.util.concurrent.Semaphore;
+
+class ConnectionPool {
+    private final Semaphore permits = new Semaphore(3);
+
+    public void useConnection() throws InterruptedException {
+        permits.acquire();
+        try {
+            // Use one of the three available connections.
+        } finally {
+            permits.release();
+        }
+    }
+}
+```
+
+Use a semaphore to limit access to a fixed-size resource, such as a connection
+pool. Put `release()` in a `finally` block so the permit is returned even if
+the work fails. `acquire()` is interruptible, so handle or propagate
+`InterruptedException`. A semaphore does not protect shared data by itself;
+choose its permit count and scope to match the resource being controlled.
+
 ### `wait()`, `notify()` and `notifyAll()`
 
 These methods let threads coordinate by waiting for a condition associated with
