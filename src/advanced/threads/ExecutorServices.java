@@ -58,8 +58,20 @@ public class ExecutorServices {
 
         // future with callable
         StringJoinerCallable callable = new StringJoinerCallable(List.of("A", "B", "C", "D"));
-        String string = dynamicPool.submit(callable).get();
-        System.out.println(string);
+
+        // future<same type from callable>
+        Future<?> string = dynamicPool.submit(callable);
+
+        // "get" gets the callable return
+        System.out.println(string.get());
+
+        // get and submit with callable can throws exceptions
+
+        // FUTURE TASK - we can pass a callable to param
+        FutureTask<String> task = new FutureTask<>(new StringJoinerCallable(List.of("D", "C", "B", "A")));
+        dynamicPool.submit(task);
+        System.out.println(task.get());
+
         dynamicPool.shutdown();
 
     }

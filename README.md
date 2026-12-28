@@ -247,10 +247,10 @@ jdeps myapp.jar
 jdeps -verbose:package myapp.jar
 
 # Show module dependencies
-jdeps --list-deps myapp.jar
+jdeps --readAll-deps myapp.jar
 
 # Show transitive module dependencies
-jdeps --list-reduced-deps myapp.jar
+jdeps --readAll-reduced-deps myapp.jar
 
 # Analyze a specific module
 jdeps --module-path mods --module mymodule

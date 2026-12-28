@@ -5,7 +5,7 @@ import java.util.*;
 public class Main {
 
     /**
-     * Receive a map and return a list of entry
+     * Receive a map and return a readAll of entry
      * @param map of String, Integer
      * @return List -> Map.Entry -> String, Integer
      */

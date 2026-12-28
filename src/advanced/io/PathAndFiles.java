@@ -61,7 +61,7 @@ public class PathAndFiles {
         // FILES to move a file
         // Files.move(from, to);
 
-        // FILES to list dirs
+        // FILES to readAll dirs
         DirectoryStream<Path> files = Files.newDirectoryStream(Path.of(""), "*.md");
         for (Path file: files) {
             System.out.println(Files.isDirectory(file) ? "> " + file : file);

@@ -31,7 +31,7 @@ import java.util.stream.Stream;
  * <h4> TERMINAL OPERATIONS
  * <ul>
  *      <li>{@code collect()}: Colect an element with a Collection</li>
- *      <li>{@code toList()}: Convert to list </li>
+ *      <li>{@code toList()}: Convert to readAll </li>
  *      <li>{@code forEach()}: Iterate elements </li>
  *      <li>{@code count()}: Count elements </li>
  *      <li>{@code min()}: Return max value </li>

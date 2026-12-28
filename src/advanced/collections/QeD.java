@@ -6,7 +6,7 @@ public class QeD {
 
     /* QUEUE
     *  - First in First Out
-    *  - Q -> to list objects with this behavior
+    *  - Q -> to readAll objects with this behavior
     *  DEQUE
     *   - Last in First Out
     *  - D -> to unlist objects but with a inverse behaviour

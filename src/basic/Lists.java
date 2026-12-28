@@ -9,7 +9,7 @@ public class Lists {
     
     // --------------- LIST
 
-    // list - array with dinamic length
+    // readAll - array with dinamic length
     // List<type> listname = new Arraylist<type>()
     List<String> names = new ArrayList<>();
 
@@ -23,7 +23,7 @@ public class Lists {
 
     names.remove(0); // remove by index or value
 
-    int listSize = names.size(); // return list size
+    int listSize = names.size(); // return readAll size
 
     boolean arrayEmpty = names.isEmpty(); // return boolean
 

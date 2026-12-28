@@ -32,8 +32,8 @@ public class Text {
         // trim - cut white spaces
         System.out.println(lorem.substring(0, 5).trim()); // lorem
 
-        // to find some text inside string (first)
-        // lastIndexOf to find last
+        // to read some text inside string (first)
+        // lastIndexOf to read last
         System.out.println(lorem.indexOf("Ip")); // 6 (pos)
 
         // to return a string replaced (old, new)

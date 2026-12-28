@@ -210,6 +210,8 @@ from `sleep()`: sleeping does not release any monitor held by the thread.
 
 The `volatile` keyword guarantees visibility of changes to a variable across threads.
 
+- Gets value from memory not cache.
+
 ```java
 private volatile boolean running = true;
 ```

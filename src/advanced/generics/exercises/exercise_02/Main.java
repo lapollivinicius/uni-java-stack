@@ -9,9 +9,9 @@ public class Main {
 
     public static void main(String[] args) {
 
-        // List<String> list = new ArrayList<>(List.of("john", "mary", "anne", "belle", "jane"));
-        // List<Integer> list = new ArrayList<>(List.of(6,1,2,7,3,9,8,4,5));
-        // List<Double> list = new ArrayList<>(List.of(1.1,3.3,5.5,2.2,7.7,4.4,8.8,9.9,6.6));
+        // List<String> readAll = new ArrayList<>(List.of("john", "mary", "anne", "belle", "jane"));
+        // List<Integer> readAll = new ArrayList<>(List.of(6,1,2,7,3,9,8,4,5));
+        // List<Double> readAll = new ArrayList<>(List.of(1.1,3.3,5.5,2.2,7.7,4.4,8.8,9.9,6.6));
 
         List<Employee> list = new ArrayList<>(List.of(
                 new Employee("john", "doe", 20, 1.70, 93),

@@ -24,7 +24,7 @@ public class Lst {
         // it needs to receive objects <>
         List<Integer> lst = new ArrayList<>();
 
-        // immutable list (it cannot be modified)
+        // immutable readAll (it cannot be modified)
         List<String> lst_2 = List.of("John", "Abby");
 
         // to add item
@@ -55,17 +55,17 @@ public class Lst {
             // ite.remove();
         }
 
-        // array -> list
+        // array -> readAll
         Integer[] arr = {1, 2, 3, 4, 5};
         List<Integer> lst_3 = Arrays.asList(arr);
 
-        // list -> array
+        // readAll -> array
         lst_3.toArray(arr);
 
         List<String> list = new ArrayList<>();
         List<String> list_1 = new ArrayList<>();
 
-        // Add an element to the end of the list
+        // Add an element to the end of the readAll
         list.add("Apple");
 
         // Add an element at a specific position
@@ -92,19 +92,19 @@ public class Lst {
         // Remove elements that match a condition
         list.removeIf(item -> item.startsWith("A"));
 
-        // Check if the list contains a specific element
+        // Check if the readAll contains a specific element
         list.contains("Apple");
 
-        // Check if the list contains all elements from another collection
+        // Check if the readAll contains all elements from another collection
         list.containsAll(list_1);
 
-        // Get the number of elements in the list
+        // Get the number of elements in the readAll
         list.size();
 
-        // Check if the list is empty
+        // Check if the readAll is empty
         list.isEmpty();
 
-        // Remove all elements from the list
+        // Remove all elements from the readAll
         list.clear();
 
         // Get the index of the first occurrence of an element
@@ -118,10 +118,10 @@ public class Lst {
 
         // Sorting using class Comparator (it can be modified)
 
-        // Sort the list using natural ordering
+        // Sort the readAll using natural ordering
         list.sort(Comparator.naturalOrder());
 
-        // Sort the list using a custom comparator
+        // Sort the readAll using a custom comparator
         list.sort(Comparator.comparing(String::length));
 
         // Reverse the order of the elements
@@ -132,25 +132,25 @@ public class Lst {
 
         // Stream and others
 
-        // Create a sequential stream from the list
+        // Create a sequential stream from the readAll
         list.stream();
 
-        // Create a parallel stream from the list
+        // Create a parallel stream from the readAll
         list.parallelStream();
 
-        // Convert the list to an array
+        // Convert the readAll to an array
         list.toArray();
 
-        // Convert the list to a typed array
+        // Convert the readAll to a typed array
         list.toArray(new String[0]);
 
         // Iterate through each element using a lambda expression
         list.forEach(item -> System.out.println(item));
 
-        // Get a list iterator for forward and backward traversal
+        // Get a readAll iterator for forward and backward traversal
         list.listIterator();
 
-        // Get a list iterator starting at a specific index
+        // Get a readAll iterator starting at a specific index
         list.listIterator(2);
 
         // --------------------------
